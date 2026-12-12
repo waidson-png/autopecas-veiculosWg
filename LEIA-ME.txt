@@ -1,0 +1,22 @@
+AUTO PEÇAS RODA BEM — SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: página inicial
+- sobre.html: página institucional
+- privacidade.html: política de privacidade (modelo inicial)
+- termos.html: termos de uso (modelo inicial)
+- css/style.css: estilos
+- js/script.js: pequenos comportamentos
+- img/: imagens fornecidas pelo cliente
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador ou envie toda a pasta para sua hospedagem.
+3. Mantenha a estrutura de pastas e os nomes dos arquivos.
+
+Observações:
+- O site utiliza Bootstrap 5.3.3 e Bootstrap Icons por CDN; é necessária conexão à internet para carregar esses recursos.
+- O botão WhatsApp usa o telefone informado: +55 62 3271-5688.
+- Revise os textos legais com base nos processos reais da empresa, especialmente cookies, hospedagem, métricas, publicidade e tratamento de dados, antes de publicar.
+- As imagens foram incluídas como fornecidas. Confirme que a empresa possui autorização de uso de todas as imagens.
+- A inclusão de páginas legais não garante aprovação no Google Ads. Revise também a página de destino, as práticas comerciais e as políticas atuais da plataforma.
